@@ -16,4 +16,4 @@ This is a simple Todo App built using HTML, CSS, and JavaScript. Users can add, 
 - JavaScript
 
 ## 👩‍💻 Author
-Zainab Andleeb
+Zainab Andleebs
